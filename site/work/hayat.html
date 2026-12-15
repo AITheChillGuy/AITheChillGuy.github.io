@@ -4,38 +4,47 @@
 <title>HAYAT — Contactless Sensing & Data Analysis | Ahmed Ibrahim</title>
 <meta name="description" content="HAYAT: Ahmed Ibrahim's Qatar University research into wireless vital-sign sensing, ESP32 hardware, data quality, AI models, and prototype development.">
 <link rel="canonical" href="https://aithechillguy.github.io/work/hayat.html"><meta property="og:title" content="HAYAT — Contactless Sensing & Data Analysis"><meta property="og:description" content="Wireless sensing, data analysis and embedded prototyping for contactless vital-sign research."><meta property="og:type" content="article"><meta property="og:url" content="https://aithechillguy.github.io/work/hayat.html"><meta property="og:image" content="https://aithechillguy.github.io/assets/current-work/hayat-field-ward.webp"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css?v=20261015"><link rel="stylesheet" href="../qu-projects.css?v=20261215"><link rel="stylesheet" href="../qu-project-themes.css?v=20261215"><script src="../theme.js?v=20261015" defer></script><script src="../qu-projects.js?v=20261215" defer></script></head>
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css?v=20261015"><link rel="stylesheet" href="../qu-projects.css?v=20261215"><link rel="stylesheet" href="../qu-project-themes.css?v=ward-3d"><script src="../theme.js?v=20261015" defer></script><script src="../qu-projects.js?v=20261215" defer></script><script type="module" src="../hayat-ward.js"></script></head>
 <body id="top" class="qu-page hayat-page"><a class="qu-skip" href="#main">Skip to content</a>
 <nav class="qu-nav qu-shell" aria-label="Portfolio navigation"><a href="../index.html#current-work">↖ Ahmed Ibrahim / Current work</a><div><a class="qu-nav-next" href="sealine.html">Next: Sealine Beach ↗</a><button class="theme-toggle qu-theme" type="button" aria-label="Toggle light/dark theme"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></div></nav>
 <main id="main">
 <header class="qu-hero qu-shell hayat-hero">
   <div class="hayat-opening">
-    <div class="hayat-overview">
+    <div>
       <p class="qu-eyebrow">Qatar University · Research prototype</p>
       <h1>HAYAT</h1>
+    </div>
+    <div class="hayat-overview">
       <p class="qu-lead"><strong>Contactless sensing for a field hospital.</strong> We’re exploring how wireless signals can help estimate breathing and heart rate across a shared ward.</p>
       <div class="qu-hero-actions"><a href="#analysis">Explore the analysis <span aria-hidden="true">↓</span></a><a href="#film">Watch the overview <span aria-hidden="true">↗</span></a></div>
     </div>
-    <div class="hayat-ward-viewer" data-qu-switcher>
-      <div class="qu-tablist" role="tablist" aria-label="HAYAT prototype views">
-        <button type="button" role="tab" id="ward-tab" aria-controls="ward-panel" aria-selected="true">Field ward</button>
-        <button type="button" role="tab" id="interior-tab" aria-controls="interior-panel" aria-selected="false">Interior</button>
-        <button type="button" role="tab" id="enclosure-tab" aria-controls="enclosure-panel" aria-selected="false">Sensor enclosure</button>
-      </div>
-      <figure class="qu-panel hayat-ward-view" id="ward-panel" role="tabpanel" aria-labelledby="ward-tab" tabindex="0">
-        <img src="../assets/current-work/hayat-field-ward.webp" width="1760" height="1174" alt="Cutaway of a canvas field hospital with eight beds around a central wireless transmitter" fetchpriority="high">
-        <figcaption>Field ward concept · Eight-bed layout</figcaption>
-      </figure>
-      <figure class="qu-panel hayat-ward-view" id="interior-panel" role="tabpanel" aria-labelledby="interior-tab" tabindex="0">
-        <img src="../assets/current-work/hayat-ward-interior.webp" width="1760" height="1162" alt="Front view of the ward model showing the beds, sensor positions and illustrated signal coverage" loading="lazy">
-        <figcaption>Ward interior · Illustrative signal coverage</figcaption>
-      </figure>
-      <figure class="qu-panel hayat-ward-view" id="enclosure-panel" role="tabpanel" aria-labelledby="enclosure-tab" tabindex="0">
-        <img src="../assets/current-work/hayat-sensor-exploded.webp" width="1600" height="1200" alt="Exploded rendering of the HAYAT sensor enclosure and its mounting parts" loading="lazy">
-        <figcaption>Sensor enclosure · Assembly render</figcaption>
-      </figure>
-    </div>
   </div>
+  <figure class="hayat-ward-viewer" data-ward-viewer>
+    <div class="hayat-model-stage">
+      <img class="hayat-model-fallback" src="../assets/current-work/hayat-field-ward.webp"
+        width="1760" height="1174" alt="Cutaway render of the HAYAT field hospital tent with eight beds" fetchpriority="high">
+      <model-viewer id="hayat-ward-model" src="../assets/current-work/hayat-ward.glb"
+        alt="Rotatable 3D model of the HAYAT field hospital tent, with eight beds and staff inside"
+        aria-describedby="hayat-model-help" aria-hidden="true" camera-controls disable-pan touch-action="pan-y"
+        interaction-prompt="none" environment-image="neutral" exposure="1.1"
+        tone-mapping="neutral" shadow-intensity=".42" shadow-softness=".85"
+        camera-orbit="31deg 64deg 94%" min-camera-orbit="auto 8deg 58%"
+        max-camera-orbit="auto 88deg 150%" field-of-view="29deg"
+        animation-name="Ward opening" loading="eager">
+      </model-viewer>
+    </div>
+    <figcaption class="hayat-model-caption">
+      <div>
+        <strong>Field ward concept</strong>
+        <span id="hayat-model-help" hidden>Drag to rotate. Scroll or pinch to zoom.</span>
+        <span data-ward-status role="status" hidden></span>
+      </div>
+      <div class="hayat-model-actions" data-ward-actions hidden>
+        <button type="button" data-ward-roof aria-controls="hayat-ward-model">Close tent</button>
+        <button type="button" data-ward-reset aria-controls="hayat-ward-model">Reset view</button>
+      </div>
+    </figcaption>
+  </figure>
   <dl class="qu-meta hayat-meta"><div><dt>Hardware</dt><dd>ESP32-C6</dd></div><div><dt>Signal</dt><dd>Wi-Fi channel state information</dd></div><div><dt>Measures under study</dt><dd>Breathing and heart rate</dd></div><div><dt>Stage</dt><dd>Pilot development</dd></div></dl>
 </header>
 <section class="hayat-protocol" id="analysis" aria-labelledby="analysis-heading">
@@ -49,6 +58,8 @@
 <div class="qu-panel" id="analyse-panel" role="tabpanel" aria-labelledby="analyse-tab" tabindex="0"><h3>Examine the signal and its confounds.</h3><p>The research considers respiratory and cardiac patterns alongside movement, background variation, and cross-person interference. The pilot plan includes empty, single-person, simultaneous, and bystander conditions to structure those comparisons.</p><dl class="qu-checks"><div><dt>Signal analysis</dt><dd>Patterns and motion effects</dd></div><div><dt>Multi-person sensing</dt><dd>Separation and assignment</dd></div></dl></div>
 <div class="qu-panel" id="validate-panel" role="tabpanel" aria-labelledby="validate-tab" tabindex="0"><h3>Compare against a reference.</h3><p>The pilot plan uses synchronized heart-rate and respiratory references and held-out scenarios. Rate error, unavailable readings, assignment to the wrong bed, and sensitivity to movement are evaluated as separate questions.</p><dl class="qu-checks"><div><dt>Reference</dt><dd>Synchronized independent measurements</dd></div><div><dt>Study questions</dt><dd>Accuracy, availability, assignment</dd></div></dl></div>
 </div></div></section>
-<section class="qu-section qu-shell qu-role" aria-labelledby="contribution-heading"><div><p class="qu-eyebrow">My contribution</p><h2 id="contribution-heading">Hardware, data, and the prototype around them.</h2></div><div class="qu-role-copy"><p><strong>AI and analysis:</strong> working with sensor measurements, preparing data, and investigating models for vital-sign estimation.</p><p><strong>Prototyping:</strong> integrating hardware components and developing 3D models for the enclosure and assembly.</p><p><strong>Communication:</strong> producing a project overview that explains the sensing concept and intended workflow.</p><div class="qu-research-direction"><strong>Current stage</strong>Research and pilot development. The film illustrates the intended monitoring workflow using simulated data.</div></div></section>
+<section class="qu-section qu-shell qu-role" aria-labelledby="contribution-heading"><div><p class="qu-eyebrow">My contribution</p><h2 id="contribution-heading">Hardware, data, and the prototype around them.</h2>
+<figure class="hayat-enclosure"><img src="../assets/current-work/hayat-sensor-exploded.webp" width="1600" height="1200" alt="Exploded render of the HAYAT sensor enclosure and mounting parts" loading="lazy" decoding="async"><figcaption class="qu-caption">Sensor enclosure · Assembly render</figcaption></figure></div>
+<div class="qu-role-copy"><p><strong>AI and analysis:</strong> working with sensor measurements, preparing data, and investigating models for vital-sign estimation.</p><p><strong>Prototyping:</strong> integrating hardware components and developing 3D models for the enclosure and assembly.</p><p><strong>Communication:</strong> producing a project overview that explains the sensing concept and intended workflow.</p><div class="qu-research-direction"><strong>Current stage</strong>Research and pilot development. The film illustrates the intended monitoring workflow using simulated data.</div></div></section>
 <section class="qu-section qu-shell" id="film" aria-labelledby="film-heading"><p class="qu-eyebrow">Project film</p><h2 id="film-heading">HAYAT — Overview</h2><figure class="qu-film"><video class="qu-video" controls playsinline preload="none" width="1920" height="1080" poster="../assets/current-work/hayat-poster.webp" aria-label="HAYAT product overview" aria-describedby="film-caption"><source src="../assets/current-work/hayat-overview.mp4" type="video/mp4"><p><a href="../assets/current-work/hayat-overview.mp4">Watch the HAYAT overview.</a></p></video><figcaption id="film-caption"><span>1:00 · Product overview</span><span>Illustrative animation · Simulated data</span></figcaption></figure></section>
 </main><footer class="qu-footer qu-shell"><a href="../index.html#current-work">↖ Back to current work</a><a href="sealine.html">Explore Sealine Beach ↗</a><a href="#top">Back to top ↑</a></footer></body></html>
