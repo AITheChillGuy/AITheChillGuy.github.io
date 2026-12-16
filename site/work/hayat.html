@@ -4,41 +4,34 @@
 <title>HAYAT — Contactless Sensing & Data Analysis | Ahmed Ibrahim</title>
 <meta name="description" content="HAYAT: Ahmed Ibrahim's Qatar University research into wireless vital-sign sensing, ESP32 hardware, data quality, AI models, and prototype development.">
 <link rel="canonical" href="https://aithechillguy.github.io/work/hayat.html"><meta property="og:title" content="HAYAT — Contactless Sensing & Data Analysis"><meta property="og:description" content="Wireless sensing, data analysis and embedded prototyping for contactless vital-sign research."><meta property="og:type" content="article"><meta property="og:url" content="https://aithechillguy.github.io/work/hayat.html"><meta property="og:image" content="https://aithechillguy.github.io/assets/current-work/hayat-field-ward.webp"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css?v=20261015"><link rel="stylesheet" href="../qu-projects.css?v=20261215"><link rel="stylesheet" href="../qu-project-themes.css?v=ward-3d"><script src="../theme.js?v=20261015" defer></script><script src="../qu-projects.js?v=20261215" defer></script><script type="module" src="../hayat-ward.js"></script></head>
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css?v=20261015"><link rel="stylesheet" href="../qu-projects.css?v=20261215"><link rel="stylesheet" href="../qu-project-themes.css?v=camp-and-ward"><script src="../theme.js?v=20261015" defer></script><script src="../qu-projects.js?v=20261215" defer></script><script type="module" src="../hayat-ward.js"></script></head>
 <body id="top" class="qu-page hayat-page"><a class="qu-skip" href="#main">Skip to content</a>
 <nav class="qu-nav qu-shell" aria-label="Portfolio navigation"><a href="../index.html#current-work">↖ Ahmed Ibrahim / Current work</a><div><a class="qu-nav-next" href="sealine.html">Next: Sealine Beach ↗</a><button class="theme-toggle qu-theme" type="button" aria-label="Toggle light/dark theme"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button></div></nav>
 <main id="main">
 <header class="qu-hero qu-shell hayat-hero">
   <div class="hayat-opening">
-    <div>
-      <p class="qu-eyebrow">Qatar University · Research prototype</p>
-      <h1>HAYAT</h1>
-    </div>
-    <div class="hayat-overview">
-      <p class="qu-lead"><strong>Contactless sensing for a field hospital.</strong> We’re exploring how wireless signals can help estimate breathing and heart rate across a shared ward.</p>
-      <div class="qu-hero-actions"><a href="#analysis">Explore the analysis <span aria-hidden="true">↓</span></a><a href="#film">Watch the overview <span aria-hidden="true">↗</span></a></div>
-    </div>
+    <p class="qu-eyebrow">Qatar University</p>
+    <h1>HAYAT</h1>
+    <p class="qu-lead"><strong>Contactless sensing for a field hospital.</strong> We’re exploring how wireless signals can help estimate breathing and heart rate across a shared ward.</p>
+    <div class="qu-hero-actions"><a href="#analysis">Explore the analysis <span aria-hidden="true">↓</span></a><a href="#film">Watch the overview <span aria-hidden="true">↗</span></a></div>
   </div>
   <figure class="hayat-ward-viewer" data-ward-viewer>
     <div class="hayat-model-stage">
-      <img class="hayat-model-fallback" src="../assets/current-work/hayat-field-ward.webp"
-        width="1760" height="1174" alt="Cutaway render of the HAYAT field hospital tent with eight beds" fetchpriority="high">
+      <img class="hayat-model-fallback" src="../assets/current-work/hayat-ward-poster.webp"
+        width="1280" height="739" alt="Cutaway render of the HAYAT field hospital tent with eight beds" fetchpriority="high">
       <model-viewer id="hayat-ward-model" src="../assets/current-work/hayat-ward.glb"
         alt="Rotatable 3D model of the HAYAT field hospital tent, with eight beds and staff inside"
         aria-describedby="hayat-model-help" aria-hidden="true" camera-controls disable-pan touch-action="pan-y"
         interaction-prompt="none" environment-image="neutral" exposure="1.1"
         tone-mapping="neutral" shadow-intensity=".42" shadow-softness=".85"
-        camera-orbit="31deg 64deg 94%" min-camera-orbit="auto 8deg 58%"
+        camera-target="0m 0.95m 0m" camera-orbit="24deg 62deg 74%" min-camera-orbit="auto 8deg 52%"
         max-camera-orbit="auto 88deg 150%" field-of-view="29deg"
         animation-name="Ward opening" loading="eager">
       </model-viewer>
     </div>
     <figcaption class="hayat-model-caption">
-      <div>
-        <strong>Field ward concept</strong>
-        <span id="hayat-model-help" hidden>Drag to rotate. Scroll or pinch to zoom.</span>
-        <span data-ward-status role="status" hidden></span>
-      </div>
+      <span id="hayat-model-help" hidden>Drag to rotate. Scroll or pinch to zoom.</span>
+      <span data-ward-status role="status" hidden></span>
       <div class="hayat-model-actions" data-ward-actions hidden>
         <button type="button" data-ward-roof aria-controls="hayat-ward-model">Close tent</button>
         <button type="button" data-ward-reset aria-controls="hayat-ward-model">Reset view</button>
