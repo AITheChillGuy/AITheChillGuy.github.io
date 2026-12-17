@@ -213,14 +213,14 @@ html .qu-page.sealine-page {
 }
 
 html .qu-page.hayat-page {
-  --qu-bg: light-dark(#f0f6f4, #111e24);
-  --qu-ink: light-dark(#173039, #effbf9);
-  --qu-muted: light-dark(#45606a, #b6d0d1);
-  --qu-accent: light-dark(#14696a, #8de2d6);
-  --qu-soft: light-dark(#dfece8, #1b3037);
-  --ward-line: light-dark(#c1d3cf, #355459);
-  --ward-halo: light-dark(#d5e6df, #243d43);
-  --ward-orange: light-dark(#a44e11, #ffb576);
+  --qu-bg: light-dark(#f6f3ee, #080c14);
+  --qu-ink: light-dark(#172336, #edf0f6);
+  --qu-muted: light-dark(#4b586b, #b1bed1);
+  --qu-accent: light-dark(#953c16, #ffa76c);
+  --qu-soft: light-dark(#ece8e2, #111929);
+  --ward-line: light-dark(#bec6d2, #2c3c56);
+  --ward-halo: light-dark(#dbe4f0, #192b45);
+  --ward-signal: light-dark(#405c80, #a8bfdf);
 }
 
 .hayat-page .qu-nav {
@@ -261,6 +261,11 @@ html .qu-page.hayat-page {
   color: var(--qu-accent);
   font-size: clamp(70px, 8vw, 125px);
   letter-spacing: -.075em;
+}
+
+.hayat-opening .qu-eyebrow,
+.hayat-page #film .qu-eyebrow {
+  color: var(--ward-signal);
 }
 
 .hayat-page .hayat-opening .qu-lead {
@@ -384,7 +389,7 @@ html .qu-page.hayat-page {
 }
 
 .hayat-meta dt {
-  color: var(--qu-muted);
+  color: var(--ward-signal);
   letter-spacing: .045em;
 }
 
@@ -432,11 +437,15 @@ html .qu-page.hayat-page {
 
 .hayat-protocol .qu-checks {
   padding-left: 18px;
-  border-left: 3px solid var(--ward-orange);
+  border-left: 3px solid var(--ward-signal);
 }
 
 .hayat-page .qu-research-direction {
-  border-left: 3px solid var(--ward-orange);
+  border-left: 3px solid var(--qu-accent);
+}
+
+.hayat-page .qu-video {
+  background: #06090f;
 }
 
 @media (max-width: 900px) {
